@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fff0f2"><meta name="description" content="A little birthday surprise, made with love.">
+<title>A Little Birthday Surprise</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="ambient" id="ambient" aria-hidden="true"></div>
+<div class="confetti" id="confetti" aria-hidden="true"></div>
+<header class="topbar"><a class="brand" href="#" id="homeLink"><span class="brand-heart">♡</span><span>little moments</span></a><button class="plain" id="customize" aria-label="Customize birthday card">✎ <span>Personalize</span></button></header>
+<main>
+  <div id="progress" class="progress" role="status" aria-label="Surprise progress"></div>
+  <section id="scene" class="scene" aria-live="polite"></section>
+  <div class="step-nav"><button id="back" class="plain" aria-label="Previous surprise">Back</button><span id="stepText"></span><button id="restart" class="plain" aria-label="Replay from beginning">Replay</button></div>
+</main>
+<footer>A little magic for your special day <span>♡</span></footer>
+<dialog id="editor" aria-labelledby="editTitle">
+  <form id="editorForm">
+    <div class="edit-head"><div><span class="eyebrow">MAKE IT YOURS</span><h2 id="editTitle">Personalize the surprise</h2></div><button type="button" class="close" id="closeEditor" aria-label="Close personalization">×</button></div>
+    <label>Birthday person's name<input maxlength="60" id="recipient" placeholder="Someone special"></label>
+    <label>From<input maxlength="60" id="sender" placeholder="Your name"></label>
+    <label>Your letter<textarea id="message" maxlength="1600" rows="6" placeholder="Write something from your heart..."></textarea></label>
+    <label>Sweet memories <small>Choose up to 4 photos</small><input id="photos" type="file" accept="image/*" multiple></label>
+    <div id="photoPreview" class="photo-preview"></div>
+    <p class="small-note">Your photos stay in this browser. No microphone or gallery access is used unless you choose it.</p>
+    <div class="editor-actions"><button class="secondary" type="button" id="clearPhotos">Remove photos</button><button class="primary" type="submit">Save my card ♡</button></div>
+    <button class="share" id="copyLink" type="button">Copy card link (name & letter)</button>
+    <p class="small-note" id="copyStatus">The link carries your name and message, not photos. Anyone who receives the customized link can read its name and message.</p>
+  </form>
+</dialog>
+<script src="app.js"></script>
+</body></html>
