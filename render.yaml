@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: little-birthday-surprise
+    runtime: static
+    buildCommand: test -f dist/index.html
+    staticPublishPath: ./dist
+    headers:
+      - path: /*
+        name: Referrer-Policy
+        value: no-referrer
